@@ -15,9 +15,12 @@ domain_suffix_set:
 - 655424.xyz
 - 23img.com
 - 66img.cc
+- 11img.cc
+- 99img.cc
 - imgly.net
 - kelee.one
 domain_set:
 - npm.3597823.xyz
 - gss.3597823.xyz
+- flux.3597823.xyz
 - cdn.jsdelivr.net
